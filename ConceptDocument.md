@@ -94,6 +94,14 @@
 
 ---
 
+## 7. Посилання на репозиторій
+
+| Матеріал | Посилання |
+|---|---|
+| Unity-проєкт «ПУЛЬС» | [GD-2-Bozhko-flappyBirds](https://github.com/vobozhkofitm23-source/GD-2-Bozhko-flappyBirds) |
+| Концепт-документ | [ConceptDocument.md](https://github.com/vobozhkofitm23-source/GD-2-Bozhko-flappyBirds/blob/master/ConceptDocument.md) |
+
+---
 
 ## 8. Реалізація в Unity
 
